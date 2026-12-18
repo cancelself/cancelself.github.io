@@ -64,8 +64,6 @@ Ask: *Why is this not enough?*
 
 Student: "Which poison is worst?"
 Sage: "The one you don't notice."
-Student: "How do I notice it?"
-Sage: "Who is asking?"
 
 -----
 
@@ -92,7 +90,7 @@ Ask: *What is this?*
 ### Dialogue
 
 Student: "If nothing is self, who suffers?"
-Sage: "The moment suffers."
+Sage: "Suffering suffers."
 
 -----
 
@@ -125,7 +123,7 @@ Sage: "Stop looking at the army."
 
 ## Coda
 
-Alexander died at thirty-two in Babylon. The field is still here.
+Alexander commended the sages, yet continued conquering. He succumbed to the poisons at thirty-two in Babylon. The field is still here.
 
 -----
 
